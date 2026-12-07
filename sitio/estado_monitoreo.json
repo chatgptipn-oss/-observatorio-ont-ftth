@@ -1,11 +1,11 @@
 {
-  "fecha_ejecucion": "2026-11-30T10:12:35-06:00",
+  "fecha_ejecucion": "2026-12-07T10:17:28-06:00",
   "fecha_base": "2026-11-23",
   "total_fuentes": 75,
-  "capturas_nuevas": 42,
-  "no_verificables": 33,
+  "capturas_nuevas": 39,
+  "no_verificables": 36,
   "omitidas_por_duplicado": 0,
-  "observaciones_acumuladas": 159,
+  "observaciones_acumuladas": 198,
   "estatus": "ACTUALIZADO",
   "nota": "Los precios antiguos pueden estar desactualizados; no se rellenan datos fallidos"
 }
